@@ -205,3 +205,21 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Data files (too large for git)
+data/
+
+# Virtual environment
+venv/
+
+# Model weights
+models/*.pth
+models/*.pt
+
+# Jupyter
+.ipynb_checkpoints/
+
+
+.DS_Store
+af-env/
+
